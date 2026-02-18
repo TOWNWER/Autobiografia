@@ -1,0 +1,147 @@
+/* RESET GENERAL */
+body {
+  padding: 0;
+  margin: 0;
+  background-color: #ffffff;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* ========================= */
+/* HEADER / TITULO PRINCIPAL */
+/* ========================= */
+
+.titulo-container {
+  display: flex;
+  background-color: #eaf4e8;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.titulo-principal {
+  color: #97c4ad;
+  font-size: 80px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  margin: 0;
+}
+
+.logo {
+  width: 25%;
+}
+
+.logo-principal {
+  width: 250px;
+  height: auto;
+}
+
+/* ========================= */
+/* ESLOGAN */
+/* ========================= */
+
+.eslogan {
+  color: #97c4ad;
+  font-size: 28px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 10px;
+}
+
+/* ========================= */
+/* BLOG / BIOGRAFÍA */
+/* ========================= */
+
+.blog-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.entrada {
+  margin-bottom: 60px;
+}
+
+.entrada h2 {
+  color: #97c4ad;
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+.entrada p {
+  line-height: 1.8;
+  font-size: 20px;
+  color: #333;
+  background: #f7fff9;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* ========================= */
+/* IMAGEN PRINCIPAL (INICIO) */
+/* ========================= */
+
+.foto-portada {
+  display: block;
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  margin: 40px auto 60px auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================= */
+/* IMAGEN FINAL */
+/* ========================= */
+
+.foto-final {
+  display: block;
+  max-width: 700px;
+  width: 100%;
+  height: auto;
+  margin: 80px auto;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================= */
+/* INFORMACIÓN */
+/* ========================= */
+
+.informacion {
+  color: #e6fcd9;
+  font-size: 20px;
+  background-color: #8e978d;
+  padding: 30px 20px;
+}
+
+.informacion-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.titulo-direccion,
+.redes {
+  font-size: 22px;
+  color: #97c4ad;
+  font-style: oblique;
+}
+
+.direccion,
+.Nit {
+  font-size: 18px;
+}
+
+/* ========================= */
+/* PALETA DE COLORES */
+/* ========================= */
+/*
+.color1 { #8e978d };
+.color2 { #97c4ad };
+.color3 { #bfedbe };
+.color4 { #e6fcd9 };
+.color5 { #cdf2d6 };
+*/
+
